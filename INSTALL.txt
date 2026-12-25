@@ -1,0 +1,25 @@
+PathWay - normal pathway.device 40.15 (25 December 2026)
+
+ENGLISH
+Requires a PathWay SL811HS clockport controller and Poseidon installed separately.
+Back up an existing DEVS:USBHardware/pathway.device.
+Copy the included Devs/USBHardware/pathway.device into DEVS:USBHardware/.
+Do not replace your entire DEVS: directory. Restart the Amiga completely.
+In Trident, select DEVS:USBHardware/pathway.device, unit 0, and put it online.
+Save the configuration. FAT storage also needs an appropriate filesystem.
+Trident should display software version 40.15; chip revision 1.5 appears in
+its description. This is the normal driver with double buffering, not the
+measurement version. Speeds depend on CPU and system/peripheral configuration.
+
+NEDERLANDS
+Poseidon moet apart geinstalleerd zijn; Trident is het configuratieprogramma.
+Bewaar een eventuele oude DEVS:USBHardware/pathway.device.
+Kopieer alleen Devs/USBHardware/pathway.device naar DEVS:USBHardware/.
+Vervang niet de volledige DEVS:-map. Herstart de Amiga volledig.
+Kies in Trident DEVS:USBHardware/pathway.device, unit 0, en zet hem online.
+Sla de configuratie op. Voor FAT-sticks is ook een geschikt filesystem nodig.
+Trident hoort softwareversie 40.15 te tonen; chiprevisie 1.5 staat in de
+beschrijving. Dit is de normale driver met dubbele buffering, geen meetdriver.
+De snelheid hangt af van processor, systeemconfiguratie en USB-apparaat.
+
+Source code, build details and license notices are included in this archive.

@@ -1,0 +1,28 @@
+{
+  "version": "40.15",
+  "date": "2026-12-25",
+  "kind": "normal driver, double buffering, no temporary performance instrumentation",
+  "binary_bytes": 20048,
+  "binary_sha256": "5bb46925a690fe979a74f4f25990886ce328762e108b883768659757faba569f",
+  "target": "68000, soft-float, Exec 37; full Poseidon/FS OS2.04 setup not independently tested",
+  "AROS_commit": "4fc7c0b7f501b2c1592b5a8cc1a08cb41bb0910f",
+  "source_sha256": {
+    "src/PathwayDiag.c": "e3e19a64058b248f52188a2ee1edb73dd4b9075c1111a902fe218c88701a3921",
+    "src/PathwayStatus.c": "5fe97787022748c4cbf704d76d06768de8d5be9112968ac927c135ac3bbc16e4",
+    "src/massbulk_sim.c": "9ec4bdf67bce6c35d1cc9090e3e49fc7ecf232c6c9c65cba540eacc89d457887",
+    "src/massbulk_sim.h": "18b44ca219eb216a0b72095f190dea1f712eca036dbbd6931fa7e2021067e33b",
+    "src/mmakefile.src": "53e7603579bb22f9d981713260b2db5e94b9c71e6a56baa545f7baad2ce5ae53",
+    "src/pathway.c": "7816aa5aecd5fce130f3455bf03758314f4b78b12237b80919f0415568f78419",
+    "src/pathway.conf": "442b144c459ac4d644a2451c9413552ae20881ced23d4d00a27afe1ef040b911",
+    "src/pathway_diag.h": "f2d3e3cf34bd2d2cdeb52937bc39a5caccce47fc63f114ad71c859de39ce3987",
+    "src/pathway_intern.h": "41c718b471801ecd2864eeca7f245e9b112a3cafa876e9ecebfbd8bd4bc84ba4",
+    "src/sl811hs.c": "1b7782c5c23daaca9f41511418d58047a8b0a28e0a95218ca4eda11d704bca5e",
+    "src/sl811hs.h": "a82079ff7bbffc3c2bfeaa40963b7d7660a493d247b86d95a9271f8aaa43ada8",
+    "src/sl811hs_sim.c": "bc56d88ea4486fd46424d1599b5ea925787f73ed8ab0097c282d575125d74281",
+    "src/sl811hs_sim.h": "a6b017edbe6055cd0f81346836b45037e2ba151224e0dfc84cbe13ab27acc2ca",
+    "src/thylacine.c": "8b0639c2d52956de4043954bc04cba36e4fbf6b63822e4fd47ae69a458d25dde",
+    "src/thylacine.conf": "3ac137ad8214972d68bdfb31b729e4ec01de15723d9bfdfae557613e6c62c36d",
+    "src/thylacine_intern.h": "76dc16170e74c53ab2e502c2fa71c77e7b3bc513a88ef9136550d0bd37481e1b",
+    "src/usb_sim.h": "b668ffb74d0ff110a2c4f69df6827948c23f30d2f725a18c17ff79a9eda62058"
+  }
+}
