@@ -1,5 +1,8 @@
 # Third-party notices
 
+The source directories and license files listed below are included in the LHA
+release download. Extract that package to inspect them.
+
 - **poseidon-sl811hs driver:** Copyright (c) 2013, Jason S. McMullan.
   Original redistribution terms are included verbatim in `LICENSE.txt` and
   source-file headers.

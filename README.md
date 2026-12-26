@@ -1,4 +1,4 @@
-# PathWay USB driver for Amiga clockport
+# Pathway
 
 Normal `pathway.device` driver for the **PathWay SL811HS clockport USB controller**,
 used with the **Poseidon USB stack**. Trident is Poseidon's configuration utility.
@@ -7,7 +7,9 @@ used with the **Poseidon USB stack**. Trident is Poseidon's configuration utilit
 
 **Current normal version: 40.15 (25 December 2026).**
 
-[Download the Amiga LHA package](downloads/Pathway-driver.lha?raw=true)
+[Download the latest Amiga LHA package](https://github.com/Pragakhan09/Pathway/releases/latest/download/Pathway-driver.lha)
+
+[All releases](https://github.com/Pragakhan09/Pathway/releases)
 
 The archive includes the driver, installation instructions, source code and
 third-party license notices. It does **not** contain the temporary measurement
@@ -53,8 +55,11 @@ change was build-tested; the hardware transfer measurements used the related
 
 ## Source and verification
 
-Source: `src/`. Tests: `tests/`. Runtime source snapshots: `runtime-source/`.
-See [BUILD.md](BUILD.md) and [CHANGELOG.md](CHANGELOG.md).
+The complete source tree is included **inside the LHA download**: driver source
+in `src/`, tests in `tests/`, and runtime source snapshots in `runtime-source/`.
+Extract the LHA before using the build/test commands below. The repository
+currently hosts the downloads and documentation; PCB/PCBA files may be added
+separately in future. See [BUILD.md](BUILD.md) and [CHANGELOG.md](CHANGELOG.md).
 
 ```sh
 ASAN_OPTIONS=detect_leaks=0 python3 tests/run.py
@@ -70,7 +75,8 @@ the emitted HUNK file and its relocations were checked separately.
 
 Based on Jason S. McMullan's [poseidon-sl811hs](https://github.com/ezrec/poseidon-sl811hs).
 The original driver license is retained in [LICENSE.txt](LICENSE.txt).
-AROS runtime components and GCC runtime retain their own licenses in `licenses/`.
+AROS runtime components and GCC runtime retain their own licenses, included
+in the LHA under `licenses/`.
 See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 This repository distributes the driver software. It does not publish or grant

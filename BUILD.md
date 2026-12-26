@@ -1,5 +1,9 @@
 # Build and test
 
+First extract the complete source tree from the LHA release download.
+The commands below are run from that extracted directory, which contains
+`src/`, `tests/`, `runtime-source/` and `Devs/USBHardware/`.
+
 The supplied binary is an Amiga HUNK device, built for `-march=68000`,
 `-msoft-float`, `-Os`, Exec API 37, using AROS m68k GCC 6.5.0.
 
